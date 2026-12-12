@@ -373,3 +373,7 @@ cargo test --workspace --locked
 ```
 
 Conformance is rerun with `tests/interop/run_tck.sh`, `tests/interop/python_client.py`, `tests/interop/check_schemas.py` and `tests/interop/card_signatures.py`; `PALS_CONFORMANCE_DIR=docs/conformance/hito-3` sends the TCK reports to the milestone 3 directory instead of `docs/conformance/hito-1` (see the [report](docs/conformance/hito-3/README.md#ejecución)). The exit tests are rerun with `tests/exit/run.sh` (milestone 1), `tests/exit/hito-2.sh` (milestone 2) and `tests/exit/hito-3.sh` (milestone 3), which need Linux with Docker and internet access (see [`tests/exit/README.md`](tests/exit/README.md)). Upgrading `libp2p` or `iroh` also reruns the adapter's tests, `crates/pals/tests/dht_transport.rs`. Guidelines for coding agents are in [`CLAUDE.md`](CLAUDE.md).
+
+## License
+
+Copyright (c) 2026 Rosepetal. All rights reserved. This repository is proprietary and confidential: see [LICENSE](LICENSE).
